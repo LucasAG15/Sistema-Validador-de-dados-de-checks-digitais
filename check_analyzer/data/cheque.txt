@@ -1,0 +1,5 @@
+ID:123
+João da Silva
+Maria Oliveira
+VALOR:8500.50
+DATA:2025-01-10
